@@ -1,17 +1,17 @@
 {
   "plugins":[{
     "apiVersion":"1.0",
-    "package":"pmvhaven-7.ppp",
-    "sha256":"043078db2d085f046545cc02bd4783df8f72b062c377b068f2e98c4ff6c35cf4",
-    "signature":"IV/fXSgmVt1keVf9szO+6rXfrTq2YNnVIvzElyKFXMnCn1HxbGWmEDjoXWfh5bfF5Z9mR16X5L7qlMqADyITCg==",
+    "package":"pmvhaven-8.ppp",
+    "sha256":"04663c29c3b30bea670d8dc25b7b8b146249197d7fedf5002e5127eeec23a9f4",
+    "signature":"8YAMDzciFYK2fdjhGX/Y33XgZqRN8gVbbePmJrNRZVsVPzxsBJqb+U1GOIAK2f5VTm9lnbkt3KVxsJfh8fJ6Dg==",
     "nsfw":true,
     "pluginId":"io.github.mukunaa.pmvhaven",
     "author":"mukunaa",
     "name":"PMVHaven",
     "description":"Browse, search and play videos from PMVHaven, with the site filters, uploader pages, comments and related videos. Search words: tag:x model:\"a b\" creator:x artist:x song:x, with a leading minus to exclude. Adult content (18+).",
     "publicKey":"ytyCtclgotbS02iCtYD0cxPuKscI7hBWIaKtXOwXpQQ=",
-    "versionName":"1.2.4",
-    "versionCode":7
+    "versionName":"1.2.5",
+    "versionCode":8
   }],
   "name":"PMVHaven Plugin",
   "formatVersion":1
