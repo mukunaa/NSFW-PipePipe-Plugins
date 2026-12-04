@@ -1,30 +1,30 @@
 {
   "plugins":[{
     "apiVersion":"1.0",
-    "package":"pmvhaven-8.ppp",
-    "sha256":"04663c29c3b30bea670d8dc25b7b8b146249197d7fedf5002e5127eeec23a9f4",
-    "signature":"8YAMDzciFYK2fdjhGX/Y33XgZqRN8gVbbePmJrNRZVsVPzxsBJqb+U1GOIAK2f5VTm9lnbkt3KVxsJfh8fJ6Dg==",
+    "package":"pmvhaven-9.ppp",
+    "sha256":"80471d0efde91386751d0e8ccad5659c94c76c5677845109093aafbe3c5d0b9b",
+    "signature":"tiGilrRyVf1Y42fviU7CvWXD5ndtEabJk1kzzq/wJgzFDPmMX+QyiazrTlY2s4Mtg4I4DqFc/CJXueIksWiTCA==",
     "nsfw":true,
     "pluginId":"io.github.mukunaa.pmvhaven",
     "author":"mukunaa",
     "name":"PMVHaven",
     "description":"Browse, search and play videos from PMVHaven, with the site filters, uploader pages, comments and related videos. Search words: tag:x model:\"a b\" creator:x artist:x song:x, with a leading minus to exclude. Adult content (18+).",
     "publicKey":"ytyCtclgotbS02iCtYD0cxPuKscI7hBWIaKtXOwXpQQ=",
-    "versionName":"1.2.5",
-    "versionCode":8
+    "versionName":"1.2.6",
+    "versionCode":9
   },{
     "apiVersion":"1.0",
-    "package":"pornhub-3.ppp",
-    "sha256":"038a185c4c6085495de23e008d3c91de09773b03b98d739fef060123c647cca8",
-    "signature":"6lnWhCA4NjnnZDJ6ttG61A7NO2LEABUrvltR0S9q5ti5tJCk7E3QQFEp03SEbdAPIVIFt9KJfTUBLdPvlclqDQ==",
+    "package":"pornhub-4.ppp",
+    "sha256":"7a324674535f0534c6b264e721211f878bf9d3ef25592d1b0a250cf18f4066b5",
+    "signature":"tsQRIMSqwgl5OMDWDY1zo3uALmofWfrRamPqxLD6tTLXgOZsBtpVSIT/RI3C2VO/qjjkHYLCki94zq9+BNmxAA==",
     "nsfw":true,
     "pluginId":"io.github.mukunaa.pornhub",
     "author":"mukunaa",
     "name":"PornHub Experimental",
     "description":"Browse, search and play videos, with uploader pages and related videos. Adult content (18+): turn on the age confirmation in this service's settings first. Real age verification is never bypassed.",
     "publicKey":"ytyCtclgotbS02iCtYD0cxPuKscI7hBWIaKtXOwXpQQ=",
-    "versionName":"0.1.2",
-    "versionCode":3
+    "versionName":"0.1.3",
+    "versionCode":4
   }],
   "name":"Plugins",
   "formatVersion":1
