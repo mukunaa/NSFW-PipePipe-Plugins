@@ -1,0 +1,18 @@
+{
+  "plugins":[{
+    "apiVersion":"1.0",
+    "package":"pmvhaven-1.ppp",
+    "sha256":"4468e7ecc1e9033b28ed996ffc9f463d6de5903eb0e60070a1612712c31d64bf",
+    "signature":"pymvTRdg6lTdAkrZdEroXQ7IEoD1FolvXPRM+nR5Qc2hmqGAM5nRqSrq6D+8UfXNpK3efcj/WnEBe/4OubbLBw==",
+    "nsfw":true,
+    "pluginId":"io.github.mukunaa.pmvhaven",
+    "author":"mukunaa",
+    "name":"PMVHaven",
+    "description":"Browse, search and play videos from PMVHaven. Adult content (18+).",
+    "publicKey":"ytyCtclgotbS02iCtYD0cxPuKscI7hBWIaKtXOwXpQQ=",
+    "versionName":"1.0.0",
+    "versionCode":1
+  }],
+  "name":"PMVHaven Plugin",
+  "formatVersion":1
+}
