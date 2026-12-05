@@ -1,30 +1,30 @@
 {
   "plugins":[{
     "apiVersion":"1.0",
-    "package":"pmvhaven-13.ppp",
-    "sha256":"8cae7f70b20020f3840fe40f83b4511522bafee7d5d6605b7f8efb61cfb24d22",
-    "signature":"Yl6CtyFZdijRerHKqqjJAs6c54gU7C08AmNq8NoH/aQeOpCEItQsU6yKwZ8+PjWiLF2ErFzi5bIGqlzK98QWDQ==",
+    "package":"pmvhaven-14.ppp",
+    "sha256":"486534e7b6a1ec2039639f7d990728098e84804dc8b0437dcc48630e88317d53",
+    "signature":"CBBvEGvMkkaEXXCjjDtyTbJFgHBjfHggJBif0LBn6UjhcKDJMwi9j+O3dKumYzExZfZq3Op3/guxHwFJjbEkCw==",
     "nsfw":true,
     "pluginId":"io.github.mukunaa.pmvhaven",
     "author":"mukunaa",
     "name":"PMVHaven",
     "description":"Browse, search and play videos from PMVHaven, with the site filters, uploader pages, comments and related videos. Search words: tag:x model:\"a b\" creator:x artist:x song:x, with a leading minus to exclude. Adult content (18+).",
     "publicKey":"ytyCtclgotbS02iCtYD0cxPuKscI7hBWIaKtXOwXpQQ=",
-    "versionName":"1.3.3",
-    "versionCode":13
+    "versionName":"1.3.4",
+    "versionCode":14
   },{
     "apiVersion":"1.0",
-    "package":"pornhub-12.ppp",
-    "sha256":"0c4fb5912d914a490b8e8778cc75b426e5257f9ff74b4e24b043dc8dd43b79fc",
-    "signature":"0AK5umzwVy9lnYi4rx2quIQORYudH1wrCLc+eQUyFbEhr45mwQJLPxNqBd/k/Li5i+eFkUeLy2dLdKzq4kEhBA==",
+    "package":"pornhub-13.ppp",
+    "sha256":"c162ae6d43624d9743d6241a6133485c8d599861bd7cd8c9bf1cef7aeda9a6c9",
+    "signature":"T0fST/mB7W9YRYOIB0WRvCjq3fqTCTPiUI9+JjDBMVit67XCBamW1GjG4w9pely+i3jiHobya5R0ky1OOqtjAw==",
     "nsfw":true,
     "pluginId":"io.github.mukunaa.pornhub",
     "author":"mukunaa",
     "name":"PornHub",
     "description":"Browse, search and play videos, with uploader pages and related videos. Adult content (18+). Real age verification is never bypassed.",
     "publicKey":"ytyCtclgotbS02iCtYD0cxPuKscI7hBWIaKtXOwXpQQ=",
-    "versionName":"0.6.0",
-    "versionCode":12
+    "versionName":"0.6.1",
+    "versionCode":13
   }],
   "name":"Plugins",
   "formatVersion":1
