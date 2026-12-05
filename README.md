@@ -9,7 +9,7 @@ Two adult (18+) service plugins for [PipePipe](https://github.com/InfinityLoop13
 
 In PipePipe, add this plugin repository URL:
 
-    https://raw.githubusercontent.com/mukunaa/pipepipeplugins/main/index.json
+    https://raw.githubusercontent.com/mukunaa/NSFW-PipePipe-Plugins/main/index.json
 
 Then install the plugins from the list.
 
