@@ -14,17 +14,17 @@
     "versionCode":13
   },{
     "apiVersion":"1.0",
-    "package":"pornhub-10.ppp",
-    "sha256":"b1d8e78cf6e3403b74557e41f6bbeb42a0cca70b060f3af6af7860e65a110027",
-    "signature":"mOVs/PpAKl1pDoTQqD0fuEDSnjIGpVdfEBNi9qMfoWZVmjWeVfh2EAeeQrqmRxWHoQR3U/p6edwSn0pmdiQ8DQ==",
+    "package":"pornhub-11.ppp",
+    "sha256":"b2fc08b418891c12771a59195cc08b5cd85757d5a4859a43414e8ed8ecbe1176",
+    "signature":"98ps3q5N9vkw7hvQ3Z0Z1QdmlbyEaFzbU7VZUjDl5jiDvQIQq198d+5QLLMTCS4AKdP2+H4c2bS4vtymCPjWAg==",
     "nsfw":true,
     "pluginId":"io.github.mukunaa.pornhub",
     "author":"mukunaa",
     "name":"PornHub",
-    "description":"Browse, search and play videos, with uploader pages and related videos. Adult content (18+): turn on the age confirmation in this service's settings first. Real age verification is never bypassed.",
+    "description":"Browse, search and play videos, with uploader pages and related videos. Adult content (18+). Real age verification is never bypassed.",
     "publicKey":"ytyCtclgotbS02iCtYD0cxPuKscI7hBWIaKtXOwXpQQ=",
-    "versionName":"0.4.0",
-    "versionCode":10
+    "versionName":"0.5.0",
+    "versionCode":11
   }],
   "name":"Plugins",
   "formatVersion":1
